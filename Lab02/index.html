@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet" href="style.css" type="text/css">
+  <title>Lab #2 | Order Form</title>
+  
+</head>
+
+<body>
+
+<div class="container">
+<article id="order-form">
+
+<h1 class="page-title">Order Form</h1>
+<p>Please fill in the form below. Payment is made at the time of delivery or pickup.</p>
+
+<form id="get-order" action="" method="post">
+
+<div>
+	<label for="fname">First Name:</label>
+	<input type="text" id="fname" name="fname" placeholder="First Name" required>
+
+	<label for="lname">Last Name:</label>
+	<input type="text" id="lname" name="lname" placeholder="Last Name" required>
+	
+	<label for="email">Email Adress:</label>
+	<input type="email" id="email" name="email" placeholder="Email Adress" required>
+	
+	<label for="phone">Phone:</label>
+	<input type="text" id="phone" name="phone" placeholder="250-882-0432" required>
+	
+	<label for="delivery">Delivery Method:</label>
+	
+	<select>
+		
+		<option value="curbside">Curbside Pickup</option>
+		<option value="instore">Pickup In Store</option>
+		<option value="courier">Deliver Via Courier ($25 Charge)</option>
+	
+	
+	</select><br>
+	
+	
+	
+
+  <!-- Macarons -->
+	<label> Macarons</label>
+	<input type="checkbox" name="macarons" value="yes">
+  
+ 
+	<select name="macarons_flavor">
+		<option value="">Choose Flavor</option>
+		<option value="vanilla">Vanilla</option>
+		<option value="chocolate">Chocolate</option>
+		<option value="mint">Matcha</option>
+		<option value="strawberry">Strawberry</option>
+	</select>
+	<input type="number" name="macarons_qnty" min="0" max="100" value="0"><br><br>
+
+  <!-- Doughnuts -->
+	<label>Doughnuts</label>
+	<input type="checkbox" name="doughnuts" value="yes">
+	
+	<select name="doughnuts_type">
+		<option value="">Choose Type</option>
+		<option value="glazed">Glazed</option>
+		<option value="chocolate">Chocolate</option>
+		<option value="sprinkle">Sprinkle</option>
+		<option value="filled">Filled</option>
+	</select>
+	
+	
+	<input type="number" name="doughnuts_qnty" min="0" max="100" value="0"><br><br>
+
+  <!-- Croissants -->
+	<label>Croissants</label>
+	<input type="checkbox" name="croissants" value="yes">
+	
+	<select name="croissants_type">
+		<option value="">Choose Type</option>
+		<option value="plain">Plain</option>
+		<option value="chocolate">Chocolate</option>
+		<option value="almond">Almond</option>
+	</select>
+	
+	
+	<input type="number" name="croissants_qnty" min="0" max="100" value="0"><br><br>
+
+  <!-- Pies -->
+	<label>Pies</label>
+	<input type="checkbox" name="pies" value="yes"> 
+	
+	
+	
+	<select name="pies_type">
+		<option value="">Choose Type</option>
+		<option value="apple">Apple</option>
+		<option value="peach">Blueberry</option>
+		<option value="pumpkin">Pumpkin</option>
+	</select>
+	
+	
+	<input type="number" name="pies_qnty" min="0" max="3" value="0"><br><br>
+
+  <!-- Cakes -->
+	<label>8" Cakes</label>
+	<input type="checkbox" name="cakes" value="yes">
+	
+	<select name="cakes_flavor">
+		<option value="">Choose Flavor</option>
+		<option value="vanilla">Vanilla</option>
+		<option value="chocolate">Chocolate</option>
+		<option value="redvelvet">Red Velvet</option>
+		<option value="carrot">Icecream</option>
+	</select>
+	
+	
+	<input type="number" name="cakes_qty" min="0" max="3" value="0"><br><br>
+
+		
+	<label for="instructions">Order Instructions:</label><br>
+	<textarea id="instructions" name="instructions" rows="5" cols="60"></textarea><br>
+
+	<label for="debit">Debit</label>
+	<input type="radio" id="debit" name="payment" value="Debit">
+	
+	<label for="cash">Cash</label>
+	<input type="radio" id="cash" name="payment" value="Cash">
+	
+	<label for="credit">Visa/Mastercard</label>
+	<input type="radio" id="credit" name="payment" value="Credit">
+	
+	
+</div>
+
+<div>
+<button class="button_1">Place Order Now</button>
+</div>
+
+</form>
+
+</article>
+</div>
+
+
+
+
+
+</body>
+
+</html>
